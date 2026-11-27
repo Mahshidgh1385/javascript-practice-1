@@ -8,8 +8,10 @@ const bmiMark = weightMark / (heightMark ** 2);
 const bmiJohn = weightJohn / (heightJohn ** 2);
 
 if (bmiMark>bmiJohn){
-    alert("mark's bmi id higher than john");
+    alert("mark's bmi is higher than john");
+}else if(bmiMark<bmiJohn){
+    alert("john's bmi is higher than mark");
 }else{
-    alert("john's bmi id higher than mark");
+alert("john's bmi is equal mark's bmi")
 }
 
