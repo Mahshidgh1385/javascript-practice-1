@@ -14,4 +14,5 @@ if (bmiMark>bmiJohn){
 }else{
 alert("john's bmi is equal mark's bmi")
 }
-
+alert(`${bmiMark} is BMI Mark
+    ${bmiJohn} is BMI John`)
