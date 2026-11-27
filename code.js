@@ -1,18 +1,38 @@
-const weightMark = Number(prompt("enter your weight,mark?(kg)"));
-const heightMark = Number(prompt("enter your height,mark?(cm)") / 100);
+const weight = Number(prompt("enter your weight?(kg)"));
+const height = Number(prompt("enter your height?(cm)")) / 100;
 
-const weightJohn = Number(prompt("enter your weight,john?(kg)"));
-const heightJohn = Number(prompt("enter your height,john?(cm)") / 100);
 
-const bmiMark = weightMark / (heightMark ** 2);
-const bmiJohn = weightJohn / (heightJohn ** 2);
+const BMI = weight / (height ** 2);
 
-if (bmiMark>bmiJohn){
-    alert("mark's bmi is higher than john");
-}else if(bmiMark<bmiJohn){
-    alert("john's bmi is higher than mark");
-}else{
-alert("john's bmi is equal mark's bmi")
+
+// with condition if/else
+// if(BMI<18.5){
+//     alert(`your BMI is ${BMI} and is Underweight}`);
+// }else if(BMI>=18.5 & BMI<25){
+//     alert(`your BMI is ${BMI} and is Normal}`);
+// }else if(BMI>=25 & BMI<30){
+//     alert(`your BMI is ${BMI} and is Overweight}`);
+// }else{
+//     alert(`your BMI is ${BMI} and is Obesity}`);
+// }
+
+//with switch
+switch (BMI) {
+    case BMI < 18.5:
+        alert(`your BMI is ${BMI} and is Underweight}`);
+        break;
+    case BMI >= 18.5 & BMI < 25:
+        alert(`your BMI is ${BMI} and is Normal}`);
+        break;
+    case BMI >= 25 & BMI < 30:
+        alert(`your BMI is ${BMI} and is Overweight}`);
+        break;
+    default:
+        alert(`your BMI is ${BMI} and is Obesity}`);
+        break;
+
 }
-alert(`${bmiMark} is BMI Mark
-    ${bmiJohn} is BMI John`)
+
+
+
+
